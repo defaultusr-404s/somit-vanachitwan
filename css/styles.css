@@ -1,18 +1,31 @@
 ﻿/* Day 3 Starter — Open this folder in VS Code at 1:00 PM and write CSS live with students! */
+:root{
+    --bg-page:#f4f7f5;
+    --canopy-dark:#14281d;
+    --canopy-mid:#1f3b2c;
+    --terracotta:#a64725;
+}
+
+*,
+*::before
+*::after{
+    box-sizing: border-box;
+}
+
 body{
     margin: 0;
     font-family: system-ui, sans-serif;
-    background-color: #f4f7f5;
+    background-color: var(--bg-page);
 }
 
 .site-header{
-    background: #14281d;
+    background: var(--canopy-dark);
     color:#fff;
     padding: 14px 16px;
 }
 
 .hero{
-    background: #1f3b2c;
+    background: var(--canopy-mid);
     color:#fff;
     padding: 72px 16px;
 }
