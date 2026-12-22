@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-labelledby="sunset-title">
+  <title id="sunset-title">Golden hour sunset over Rapti Riverbank in Sauraha</title>
+  <defs>
+    <linearGradient id="sg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#14281D"/>
+      <stop offset="45%" stop-color="#C25934"/>
+      <stop offset="78%" stop-color="#D69A3A"/>
+      <stop offset="100%" stop-color="#14281D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sg)"/>
+  <circle cx="400" cy="255" r="76" fill="#F6F3EC" opacity="0.88"/>
+  <rect x="0" y="290" width="800" height="210" fill="#14281D" opacity="0.58"/>
+  <ellipse cx="400" cy="365" rx="140" ry="14" fill="#F6F3EC" opacity="0.45"/>
+  <ellipse cx="400" cy="405" rx="95" ry="9" fill="#D69A3A" opacity="0.55"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="rhino-title">
+  <title id="rhino-title">Greater One-Horned Rhinoceros in Chitwan tall grasslands</title>
+  <defs>
+    <linearGradient id="rg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#223F2E"/>
+      <stop offset="65%" stop-color="#395A42"/>
+      <stop offset="100%" stop-color="#D69A3A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#rg)"/>
+  <circle cx="620" cy="140" r="78" fill="#F6F3EC" opacity="0.24"/>
+  <path d="M0 430 Q200 390 420 425 T800 415 L800 600 L0 600 Z" fill="#14281D"/>
+  <!-- Greater One-Horned Rhino Silhouette -->
+  <g transform="translate(225, 255)" fill="#14281D">
+    <path d="M40 120 Q20 115 16 95 Q12 65 45 52 Q95 30 165 34 Q220 26 260 54 L295 52 Q325 46 340 20 Q346 42 338 66 Q358 76 355 96 Q350 112 318 115 L298 115 L292 175 L258 175 L256 125 Q210 132 165 128 L160 175 L125 175 L128 124 L92 124 L86 175 L52 175 L56 125 Z"/>
+    <path d="M120 42 Q128 85 118 124" stroke="#2D4A37" stroke-width="4" fill="none"/>
+    <path d="M228 40 Q232 82 222 122" stroke="#2D4A37" stroke-width="4" fill="none"/>
+  </g>
+  <!-- Tall Grass Reeds -->
+  <g stroke="#D69A3A" stroke-width="3" opacity="0.55" fill="none">
+    <path d="M70 600 Q90 480 65 360"/>
+    <path d="M105 600 Q120 490 135 385"/>
+    <path d="M675 600 Q660 475 645 350"/>
+    <path d="M715 600 Q705 495 735 375"/>
+  </g>
+</svg>

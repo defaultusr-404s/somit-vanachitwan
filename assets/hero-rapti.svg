@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 720" width="900" height="720" role="img" aria-labelledby="hero-title">
+  <title id="hero-title">Dawn over the Rapti River and Chitwan Sal forest</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#14281D"/>
+      <stop offset="52%" stop-color="#274734"/>
+      <stop offset="82%" stop-color="#D69A3A" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#C25934" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1A3527"/>
+      <stop offset="55%" stop-color="#294D3A"/>
+      <stop offset="100%" stop-color="#14281D"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F6F3EC"/>
+      <stop offset="45%" stop-color="#D69A3A"/>
+      <stop offset="100%" stop-color="#D69A3A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="720" fill="url(#sky)"/>
+  <circle cx="590" cy="300" r="170" fill="url(#sun)"/>
+  <circle cx="590" cy="300" r="58" fill="#F6F3EC" opacity="0.92"/>
+  <!-- Siwalik / Churia Hills -->
+  <path d="M0 370 Q160 285 320 340 T650 315 T900 355 L900 450 L0 450 Z" fill="#1D3829" opacity="0.85"/>
+  <path d="M0 405 Q210 345 430 390 T900 380 L900 470 L0 470 Z" fill="#14281D"/>
+  <!-- River Mist -->
+  <ellipse cx="450" cy="455" rx="460" ry="34" fill="#F6F3EC" opacity="0.22"/>
+  <!-- Rapti River -->
+  <rect x="0" y="455" width="900" height="265" fill="url(#water)"/>
+  <path d="M440 455 Q560 490 610 540 T540 650 L720 650 Q690 550 660 455 Z" fill="#D69A3A" opacity="0.24"/>
+  <!-- Dugout Canoe -->
+  <g transform="translate(275, 535)">
+    <path d="M0 18 Q95 32 200 14 L182 26 Q95 40 16 26 Z" fill="#14281D"/>
+    <path d="M35 16 L39 -12 L47 -12 L46 17 Z" fill="#14281D"/>
+    <circle cx="43" cy="-19" r="6" fill="#14281D"/>
+    <line x1="47" y1="-4" x2="115" y2="34" stroke="#F6F3EC" stroke-width="2.5" opacity="0.75"/>
+  </g>
+  <!-- Foreground Elephant Grass -->
+  <g stroke="#0D1C14" stroke-width="4" stroke-linecap="round" fill="none">
+    <path d="M40 720 Q55 560 28 430"/>
+    <path d="M68 720 Q85 570 72 465"/>
+    <path d="M98 720 Q118 590 132 490"/>
+    <path d="M135 720 Q138 610 156 520"/>
+    <path d="M770 720 Q750 580 730 475"/>
+    <path d="M810 720 Q795 560 822 440"/>
+    <path d="M848 720 Q836 590 868 480"/>
+  </g>
+  <!-- Grass Plumes -->
+  <g fill="#F6F3EC" opacity="0.65">
+    <ellipse cx="28" cy="422" rx="6" ry="22" transform="rotate(-12 28 422)"/>
+    <ellipse cx="72" cy="456" rx="5" ry="18"/>
+    <ellipse cx="132" cy="482" rx="5" ry="18" transform="rotate(14 132 482)"/>
+    <ellipse cx="822" cy="432" rx="6" ry="22" transform="rotate(10 822 432)"/>
+    <ellipse cx="730" cy="468" rx="5" ry="18" transform="rotate(-10 730 468)"/>
+  </g>
+</svg>

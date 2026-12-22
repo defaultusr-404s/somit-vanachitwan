@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VanaChitwan — Chitwan Cultural &amp; Eco-Tourism</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#hero" aria-label="VanaChitwan Home"
+          >VanaChitwan</a
+        >
+        <nav aria-label="Primary Navigation">
+          <ul class="nav-list">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#plan">Plan Trip</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section id="hero" class="hero">
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <h1>Where the Jungle Breathes &amp; Heritage Lives</h1>
+            <p class="hero-copy">
+              UNESCO World Heritage wildlife, Rapti River sunsets, and authentic
+              Tharu hospitality in Chitwan, Nepal.
+            </p>
+            <a class="btn-cta" href="#plan">Plan Your Safari</a>
+          </div>
+          <figure class="hero-media">
+            <img
+              src="assets/hero-rapti.svg"
+              alt="Rapti River winding past tall grasslands in Chitwan National Park, Nepal"
+              width="520"
+            />
+            <figcaption>
+              Rapti River Corridor — Dawn canoeing along Sauraha.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="faq" class="section">
+        <div class="container">
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-layout">
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary>What is the best season to visit Chitwan?</summary>
+                <p>
+                  October to March offers cool mornings and clear grassland
+                  visibility for spotting rhinos and birds.
+                </p>
+              </details>
+              <details class="faq-item">
+                <summary>Are guided jungle walks safe for beginners?</summary>
+                <p>
+                  Yes! Every walk is led by licensed local naturalists following
+                  strict national park safety rules.
+                </p>
+              </details>
+            </div>
+            <figure class="section-media">
+              <img
+                src="assets/rhino-grassland.svg"
+                alt="Greater one-horned rhinoceros grazing in Chitwan tall elephant grass"
+                width="400"
+              />
+              <figcaption>
+                Oct–Mar: Clear grassland visibility for rhino sightings.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="plan"
+        class="section section-alt"
+        aria-labelledby="plan-heading"
+      >
+        <div class="container">
+          <h2 id="plan-heading">Plan Your VanaChitwan Visit</h2>
+          <div class="plan-layout">
+            <form class="plan-form" action="#" method="GET">
+              <div class="field">
+                <label for="full-name">Full Name</label>
+                <input
+                  type="text"
+                  id="full-name"
+                  name="fullName"
+                  placeholder="e.g., Sita Gurung"
+                  required
+                />
+              </div>
+
+              <div class="field">
+                <label for="email">Email Address</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="sita@example.com"
+                  required
+                />
+              </div>
+
+              <div class="field">
+                <label for="experience">Preferred Experience</label>
+                <select id="experience" name="experience" required>
+                  <option value="">-- Select an experience --</option>
+                  <option value="jeep-safari">Jeep Jungle Safari</option>
+                  <option value="canoe-ride">Rapti River Canoe Ride</option>
+                  <option value="tharu-culture">Tharu Cultural Evening</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="notes">Special Requests</label>
+                <textarea
+                  id="notes"
+                  name="notes"
+                  rows="3"
+                  placeholder="Group size or dietary needs..."
+                ></textarea>
+              </div>
+
+              <button class="btn-cta" type="submit">Send Inquiry</button>
+            </form>
+            <figure class="section-media">
+              <img
+                src="assets/rapti-sunset.svg"
+                alt="Golden sunset over the Rapti River in Sauraha, Chitwan"
+                width="400"
+              />
+              <figcaption>
+                Rapti River sunsets included in every VanaChitwan trip.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; 2026 VanaChitwan · Bharatpur, Chitwan, Nepal.</p>
+        <a href="#hero">Back to Top</a>
+      </div>
+    </footer>
+  </body>
+</html>
