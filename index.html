@@ -1,210 +1,443 @@
 <!doctype html>
 <html lang="en">
-  <head>
+ <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>VanaChitwan — Chitwan Cultural &amp; Eco-Tourism</title>
+    <meta
+      name="description"
+      content="VanaChitwan — Where the Jungle Breathes & Heritage Lives. Explore Chitwan National Park, Tharu cultural heritage, ethical wildlife safaris, and eco-resorts in Nepal."
+    />
+    <title>VanaChitwan — Where the Jungle Breathes &amp; Heritage Lives</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <header class="site-header">
+<header class="site-header">
       <div class="container header-inner">
-        <a class="brand" href="#hero" aria-label="VanaChitwan Home"
-          >VanaChitwan</a
-        >
-        <nav aria-label="Primary Navigation">
+        <a class="brand" href="#hero" aria-label="VanaChitwan Home">
+          <svg class="brand-mark" viewBox="0 0 36 36" width="36" height="36" aria-hidden="true">
+            <rect width="36" height="36" rx="10" fill="#14281D" />
+            <path d="M10 25C10 17 15 11 25 10C24 19 19 24 10 25Z" fill="#D69A3A" />
+            <path d="M10 25C15 20 19 16 25 10" stroke="#F6F3EC" stroke-width="2" stroke-linecap="round" />
+          </svg>
+          <span class="brand-text">
+            <span class="brand-name">VanaChitwan</span>
+            <span class="brand-tag">Chitwan, Nepal</span>
+          </span>
+        </a>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu" />
+        <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </label>
+
+        <nav class="primary-nav" aria-label="Primary navigation">
           <ul class="nav-list">
-            <li><a href="#hero">Home</a></li>
-            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#experiences">Experiences</a></li>
+            <li><a href="#wildlife">Wildlife</a></li>
+            <li><a href="#seasons">Seasons</a></li>
+            <li><a href="#faq">Etiquette &amp; FAQ</a></li>
             <li><a href="#plan">Plan Trip</a></li>
           </ul>
+          <a class="btn btn-primary nav-cta" href="#plan">Plan Itinerary</a>
         </nav>
+
+        <label for="nav-toggle" class="drawer-backdrop" aria-hidden="true"></label>
+        <aside class="mobile-drawer" aria-label="Mobile navigation">
+          <div class="drawer-header">
+            <span class="brand-name">VanaChitwan</span>
+            <label for="nav-toggle" class="drawer-close" aria-label="Close navigation menu">&times;</label>
+          </div>
+          <ul class="drawer-links">
+            <li><a href="#experiences">Experiences</a></li>
+            <li><a href="#wildlife">Wildlife &amp; Landmarks</a></li>
+            <li><a href="#seasons">Seasonality Guide</a></li>
+            <li><a href="#faq">Safari Etiquette &amp; FAQ</a></li>
+            <li><a href="#plan">Plan Trip Demo</a></li>
+          </ul>
+          <a class="btn btn-primary drawer-cta" href="#plan">Plan a Demo Itinerary</a>
+        </aside>
       </div>
     </header>
 
-    <main id="main-content">
-      <section id="hero" class="hero">
-        <div class="container hero-inner">
-          <div class="hero-content">
-            <h1>Where the Jungle Breathes &amp; Heritage Lives</h1>
-            <p class="hero-copy">
-              UNESCO World Heritage wildlife, Rapti River sunsets, and authentic
-              Tharu hospitality in Chitwan, Nepal.
+<section id="hero" class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">UNESCO World Heritage · Est. 1973</p>
+            <h1 class="hero-title">Where the Jungle Breathes &amp; <em>Heritage Lives</em></h1>
+            <p class="hero-lead">
+              Venture into Nepal’s Terai lowlands—where mist rises off the Rapti River,
+              greater one-horned rhinos graze through elephant grass, and Tharu communities
+              steward centuries of living culture.
             </p>
-            <a class="btn-cta" href="#plan">Plan Your Safari</a>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#experiences">Explore Experiences</a>
+              <a class="btn btn-secondary" href="#plan">Plan a Demo Itinerary</a>
+            </div>
           </div>
-          <figure class="hero-media">
-            <img
-              src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Chitwan_National_Park_%28Rapti_River%29.jpg/1280px-Chitwan_National_Park_%28Rapti_River%29.jpg"
-              alt="Rapti River winding past tall grasslands in Chitwan National Park, Nepal"
-              width="520"
-            />
-            <figcaption>
-              Rapti River Corridor — Dawn canoeing along Sauraha.
+
+          <figure class="hero-visual">
+            <div class="image-frame hero-frame">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Chitwan_National_Park_%28Rapti_River%29.jpg/1280px-Chitwan_National_Park_%28Rapti_River%29.jpg"
+                alt="Rapti River winding past alluvial grasslands in Chitwan National Park, Nepal"
+                width="1200" height="874"
+              />
+            </div>
+            <figcaption class="hero-caption">
+              <span class="caption-badge">Rapti River Corridor</span>
+              <span>Dawn canoeing along the northern buffer zone, Sauraha.</span>
             </figcaption>
           </figure>
+        </div>
+
+        <div class="container">
+          <dl class="metrics-strip" aria-label="Chitwan National Park key figures">
+            <div class="metric-item"><dt>UNESCO Heritage Area</dt><dd>952.63 km&sup2;</dd></div>
+            <div class="metric-item"><dt>Mammal Species</dt><dd>68+</dd></div>
+            <div class="metric-item"><dt>Recorded Bird Species</dt><dd>540+</dd></div>
+            <div class="metric-item"><dt>Indigenous Stewardship</dt><dd>Tharu Living Culture</dd></div>
+          </dl>
+        </div>
+      </section>
+      <section id="experiences" class="section">
+        <div class="container">
+          <div class="section-header">
+            <p class="eyebrow">Curated Journeys</p>
+            <h2 class="section-title">Choose Your Way Into the Terai</h2>
+            <p class="section-subtitle">
+              Switch between ethical wildlife safaris, Tharu cultural immersion, and
+              low-impact riverfront eco-lodges—powered purely by HTML5 &amp; CSS3.
+            </p>
+          </div>
+
+          <div class="tabs-shell">
+            <input type="radio" name="exp-tab" id="tab-safaris" class="tab-radio" />
+            <input type="radio" name="exp-tab" id="tab-heritage" class="tab-radio" />
+            <input type="radio" name="exp-tab" id="tab-ecostays" class="tab-radio" checked />
+
+            <div class="tab-bar" role="tablist" aria-label="Experience categories">
+              <label for="tab-safaris" class="tab-pill">Jungle Safaris</label>
+              <label for="tab-heritage" class="tab-pill">Tharu Heritage</label>
+              <label for="tab-ecostays" class="tab-pill">Eco-Resorts &amp; Lodges</label>
+            </div>
+
+            <div class="tab-panel panel-safaris">
+              <div class="card-grid-3">
+                <article class="exp-card">
+                  <div class="card-top"><span class="badge badge-amber">4 Hours</span><span class="eco-rating" aria-label="Eco-impact rating 5 out of 5">Eco 5/5</span></div>
+                  <h3>4x4 Sal Forest Jeep Drive</h3>
+                  <p>Traverse deep alluvial grasslands and riverine Sal corridors with licensed naturalists tracking rhinos, sloth bears, and pugmarks.</p>
+                  <div class="card-tags"><span class="tag">Core Zone</span><span class="tag">Easy Pace</span></div>
+                </article>
+                <article class="exp-card">
+                  <div class="card-top"><span class="badge badge-amber">90 Mins</span><span class="eco-rating" aria-label="Eco-impact rating 5 out of 5">Eco 5/5</span></div>
+                  <h3>Dugout Canoe on Rapti River</h3>
+                  <p>Glide silently at dawn in a hand-carved wooden <em>patela</em> past basking gharials, mugger crocodiles, and kingfishers.</p>
+                  <div class="card-tags"><span class="tag">Zero Engine</span><span class="tag">Birding</span></div>
+                </article>
+                <article class="exp-card">
+                  <div class="card-top"><span class="badge badge-amber">Half Day</span><span class="eco-rating" aria-label="Eco-impact rating 5 out of 5">Eco 5/5</span></div>
+                  <h3>Guided Foot Safari</h3>
+                  <p>Walk quietly with two certified trackers—no elephants, no motors—learning alarm calls, medicinal flora, and fresh river tracks.</p>
+                  <div class="card-tags"><span class="tag">Elephant-Free</span><span class="tag">Moderate</span></div>
+                </article>
+              </div>
+            </div>
+
+            <div class="tab-panel panel-heritage">
+              <div class="card-grid-3">
+                <article class="exp-card">
+                  <div class="card-top"><span class="badge badge-terracotta">Evening</span><span class="eco-rating">Community-Led</span></div>
+                  <h3>Lathi Naach (Stick Dance)</h3>
+                  <p>Experience rhythmic traditional stick choreography and folk storytelling performed by local Tharu cultural ensembles in Sauraha.</p>
+                  <div class="card-tags"><span class="tag">Living Heritage</span><span class="tag">All Ages</span></div>
+                </article>
+                <article class="exp-card">
+                  <div class="card-top"><span class="badge badge-terracotta">2 Hours</span><span class="eco-rating">Local Archive</span></div>
+                  <h3>Tharu Cultural Museum &amp; Village Walk</h3>
+                  <p>Explore mud-and-thatch architecture painted with natural mineral motifs, heirloom farming tools, and handwoven baskets in Bachhauli.</p>
+                  <div class="card-tags"><span class="tag">Architecture</span><span class="tag">Guided Walk</span></div>
+                </article>
+                <article class="exp-card">
+                  <div class="card-top"><span class="badge badge-terracotta">2.5 Hours</span><span class="eco-rating">Farm-to-Hearth</span></div>
+                  <h3>Chicher &amp; Ghonghi Culinary Hearth</h3>
+                  <p>Savor steamed sticky rice (<em>chicher</em>), spiced freshwater delicacies, mustard greens, and clay-oven flatbreads with a host family.</p>
+                  <div class="card-tags"><span class="tag">Gastronomy</span><span class="tag">Small Group</span></div>
+                </article>
+              </div>
+            </div>
+
+            <div class="tab-panel panel-ecostays">
+              <div class="card-grid-3">
+                <article class="exp-card">
+                  <div class="card-top"><span class="badge badge-canopy">Meghauli</span><span class="eco-rating">Solar Powered</span></div>
+                  <h3>Riverfront Tented Camps</h3>
+                  <p>Canvas-and-teak pavilions overlooking the confluence of the Rapti and Narayani rivers, built with zero single-use plastics.</p>
+                  <div class="card-tags"><span class="tag">Eco-Luxury</span><span class="tag">Secluded</span></div>
+                </article>
+                <article class="exp-card">
+                  <div class="card-top"><span class="badge badge-canopy">Sauraha</span><span class="eco-rating">Rainwater Harvested</span></div>
+                  <h3>Sauraha Boutique Eco-Villas</h3>
+                  <p>Rammed-earth villas shaded by indigenous bamboo groves, offering private verandas and direct naturalist briefing lounges.</p>
+                  <div class="card-tags"><span class="tag">Design-Forward</span><span class="tag">Buffer Zone</span></div>
+                </article>
+                <article class="exp-card">
+                  <div class="card-top"><span class="badge badge-canopy">Amaltari</span><span class="eco-rating">100% Local Owned</span></div>
+                  <h3>Community Eco-Homestays</h3>
+                  <p>Stay in Tharu-run courtyard cottages where hospitality revenue directly funds wetland restoration and anti-poaching patrols.</p>
+                  <div class="card-tags"><span class="tag">Community Impact</span><span class="tag">Authentic</span></div>
+                </article>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
       <!-- Guardians of the Alluvial Plains (Bento Grid) -->
-      <section id="wildlife" class="section section-alt">
+      <section id="wildlife" class="section section-tinted">
         <div class="container">
-          <p class="eyebrow">Signature Landmarks &amp; Wildlife</p>
-          <h2>Guardians of the Alluvial Plains</h2>
+          <div class="section-header">
+            <p class="eyebrow">Signature Landmarks &amp; Wildlife</p>
+            <h2 class="section-title">Guardians of the Alluvial Plains</h2>
+            <p class="section-subtitle">
+              Chitwan’s mosaic of tall elephant grass, oxbow lakes, and climax Sal forest
+              shelters some of Asia’s rarest endangered species.
+            </p>
+          </div>
+
           <div class="bento-grid">
             <article class="bento-card bento-featured">
-              <div class="bento-frame"><img src="assets/rhino-grassland.svg" alt="Greater One-Horned Rhinoceros" /></div>
-              <div class="bento-overlay"><span class="bento-tag">Flagship</span><h3>Greater One-Horned Rhinoceros</h3><p>Over 690 individuals thrive across Chitwan's alluvial grasslands.</p></div>
+              <div class="image-frame bento-frame">
+                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Indian_rhinoceros_%28Rhinoceros_unicornis%29_1.jpg/1280px-Indian_rhinoceros_%28Rhinoceros_unicornis%29_1.jpg" alt="Greater One-Horned Rhinoceros standing in tall Chitwan grasslands" loading="lazy" width="1200" height="800" />
+              </div>
+              <div class="bento-overlay">
+                <span class="bento-tag">Flagship Conservation</span>
+                <h3>Greater One-Horned Rhinoceros</h3>
+                <p>Over 690 individuals thrive across Chitwan’s riverine grasslands—one of the world’s most celebrated wildlife recovery stories.</p>
+              </div>
             </article>
+
             <article class="bento-card">
-              <div class="bento-frame"><img src="assets/gharial-rapti.svg" alt="Gharial on riverbank" /></div>
-              <div class="bento-overlay"><span class="bento-tag">Kasara</span><h3>Gharial Conservation</h3><p>Supporting endangered fish-eating crocodilians along the Rapti.</p></div>
+              <div class="image-frame bento-frame">
+                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Gharial_at_Chitwan_National_Park.jpg/1280px-Gharial_at_Chitwan_National_Park.jpg" alt="Critically endangered Gharial basking on a warm river sandbank in Chitwan National Park" loading="lazy" width="1200" height="645" />
+              </div>
+              <div class="bento-overlay">
+                <span class="bento-tag">Kasara Sanctuary</span>
+                <h3>Gharial Conservation Center</h3>
+                <p>Supporting critically endangered fish-eating crocodilians along the Rapti and Narayani channels.</p>
+              </div>
             </article>
+
             <article class="bento-card">
-              <div class="bento-frame"><img src="assets/bishazari-lake.svg" alt="Bis Hazari Tal wetland" /></div>
-              <div class="bento-overlay"><span class="bento-tag">Ramsar</span><h3>Bis Hazari Tal</h3><p>Oxbow lagoons sheltering migratory storks and marsh muggers.</p></div>
+              <div class="image-frame bento-frame">
+                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Chitwan_swamp.jpg/1280px-Chitwan_swamp.jpg" alt="Chitwan wetland lagoon surrounded by lush forest" loading="lazy" width="1200" height="763" />
+              </div>
+              <div class="bento-overlay">
+                <span class="bento-tag">Ramsar Wetland</span>
+                <h3>Bis Hazari Tal (20,000 Lakes)</h3>
+                <p>Tranquil oxbow lagoons teeming with migratory storks, lesser adjutants, and marsh muggers.</p>
+              </div>
             </article>
+
             <article class="bento-card">
-              <div class="bento-frame"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Rapti_River_Sunset_Light.jpg/1280px-Rapti_River_Sunset_Light.jpg" alt="Rapti Sunset Point" /></div>
-              <div class="bento-overlay"><span class="bento-tag">Sauraha</span><h3>Rapti Sunset Point</h3><p>Amber skies over braided riverbanks as hornbills roost.</p></div>
+              <div class="image-frame bento-frame">
+                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Rapti_River_Sunset_Light.jpg/1280px-Rapti_River_Sunset_Light.jpg" alt="Golden hour sunset reflecting across the Rapti Riverbank in Chitwan" loading="lazy" width="1200" height="800" />
+              </div>
+              <div class="bento-overlay">
+                <span class="bento-tag">Sauraha Shore</span>
+                <h3>Rapti Sunset Point</h3>
+                <p>Amber skies over braided riverbanks as hornbills return to roost in tall silk-cotton trees.</p>
+              </div>
             </article>
+
             <article class="bento-card bento-wide">
-              <div class="bento-frame"><img src="assets/tiger-corridor.svg" alt="Royal Bengal Tiger corridor" /></div>
-              <div class="bento-overlay"><span class="bento-tag">Apex Corridor</span><h3>Royal Bengal Tiger Corridors</h3><p>Connected Terai Arc Landscape sustains over 120 wild tigers.</p></div>
+              <div class="image-frame bento-frame">
+                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Royal_Bengal_Tiger_in_its_Natural_Habitat_%E2%80%93_Bardia%2C_Nepal.jpg/1280px-Royal_Bengal_Tiger_in_its_Natural_Habitat_%E2%80%93_Bardia%2C_Nepal.jpg" alt="Royal Bengal Tiger walking through dappled forest habitat in Nepal" loading="lazy" width="1200" height="800" />
+              </div>
+              <div class="bento-overlay">
+                <span class="bento-tag">Apex Corridor</span>
+                <h3>Royal Bengal Tiger Corridors</h3>
+                <p>Chitwan’s connected Terai Arc Landscape sustains over 120 wild tigers alongside chital deer, sambar, and gaur.</p>
+              </div>
             </article>
           </div>
         </div>
       </section>
 
-      <section id="faq" class="section">
+      <section id="seasons" class="section">
         <div class="container">
-          <h2>Frequently Asked Questions</h2>
-          <div class="faq-layout">
-            <div class="faq-list">
-              <details class="faq-item">
-                <summary>What is the best season to visit Chitwan?</summary>
-                <p>
-                  October to March offers cool mornings and clear grassland
-                  visibility for spotting rhinos and birds.
-                </p>
-              </details>
-              <details class="faq-item">
-                <summary>Are guided jungle walks safe for beginners?</summary>
-                <p>
-                  Yes! Every walk is led by licensed local naturalists following
-                  strict national park safety rules.
-                </p>
-              </details>
-            </div>
-            <figure class="section-media">
-              <img
-                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Indian_rhinoceros_%28Rhinoceros_unicornis%29_1.jpg/1280px-Indian_rhinoceros_%28Rhinoceros_unicornis%29_1.jpg"
-                alt="Greater one-horned rhinoceros grazing in Chitwan tall elephant grass"
-                width="800"
-              />
-              <figcaption>
-                Oct–Mar: Clear grassland visibility for rhino sightings.
-              </figcaption>
-            </figure>
+          <div class="section-header">
+            <p class="eyebrow">When to Visit</p>
+            <h2 class="section-title">Four Distinct Rhythms of Chitwan</h2>
+            <p class="section-subtitle">From crisp Himalayan-view mornings in autumn to lush emerald monsoon canopies, every season shapes how you experience the park.</p>
+          </div>
+          <div class="season-grid">
+            <article class="season-card">
+              <div class="season-top"><span class="season-months">Oct – Nov</span><h3>Autumn</h3></div>
+              <p class="season-desc">Clear skies, mild 25&deg;C days, and festive Tharu post-harvest celebrations.</p>
+              <div class="meter-group">
+                <div class="meter-label"><span>Wildlife Visibility</span><span>85%</span></div>
+                <div class="meter-track" role="img" aria-label="Wildlife visibility 85 percent"><span class="meter-fill meter-85"></span></div>
+              </div>
+              <p class="packing-note"><strong>Pack:</strong> Breathable linen, light fleece for dawn, binoculars.</p>
+            </article>
+            <article class="season-card season-peak">
+              <div class="season-top"><span class="season-months">Dec – Feb</span><h3>Winter</h3></div>
+              <p class="season-desc">River mist at sunrise and freshly cut grasslands offer peak rhino &amp; tiger sightings.</p>
+              <div class="meter-group">
+                <div class="meter-label"><span>Wildlife Visibility</span><span>95%</span></div>
+                <div class="meter-track" role="img" aria-label="Wildlife visibility 95 percent"><span class="meter-fill meter-95"></span></div>
+              </div>
+              <p class="packing-note"><strong>Pack:</strong> Warm morning layers, wool beanie, neutral earth tones.</p>
+            </article>
+            <article class="season-card">
+              <div class="season-top"><span class="season-months">Mar – May</span><h3>Spring</h3></div>
+              <p class="season-desc">Animals gather reliably around river pools and waterholes under warm skies.</p>
+              <div class="meter-group">
+                <div class="meter-label"><span>Wildlife Visibility</span><span>90%</span></div>
+                <div class="meter-track" role="img" aria-label="Wildlife visibility 90 percent"><span class="meter-fill meter-90"></span></div>
+              </div>
+              <p class="packing-note"><strong>Pack:</strong> Wide-brim sun hat, hydration flask, UPF shirt.</p>
+            </article>
+            <article class="season-card">
+              <div class="season-top"><span class="season-months">Jun – Sep</span><h3>Monsoon</h3></div>
+              <p class="season-desc">Dramatic cloudbursts, emerald forests, quiet lodges, and rich buffer-zone birding.</p>
+              <div class="meter-group">
+                <div class="meter-label"><span>Wildlife Visibility</span><span>55%</span></div>
+                <div class="meter-track" role="img" aria-label="Wildlife visibility 55 percent"><span class="meter-fill meter-55"></span></div>
+              </div>
+              <p class="packing-note"><strong>Pack:</strong> Waterproof poncho, quick-dry boots, dry bag.</p>
+            </article>
           </div>
         </div>
       </section>
 
-      <section
-        id="plan"
-        class="section section-alt"
-        aria-labelledby="plan-heading"
-      >
+      <section id="faq" class="section section-tinted">
+        <div class="container faq-layout">
+          <div class="faq-intro">
+            <p class="eyebrow">Know Before You Go</p>
+            <h2 class="section-title">Safari Etiquette &amp; Practicalities</h2>
+            <p class="section-subtitle">Respectful wildlife observation keeps Chitwan’s corridors wild. Review permits, ethical guidelines, and transit options below.</p>
+          </div>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>What park permits are required for Chitwan National Park?</summary>
+              <div class="faq-body"><p>All visitors entering the core park require an official Chitwan National Park entry permit issued at the Sauraha, Kasara, or Meghauli gates. Buffer-zone community forests issue a separate local conservation ticket.</p></div>
+            </details>
+            <details class="faq-item">
+              <summary>Why does VanaChitwan promote elephant-free safaris?</summary>
+              <div class="faq-body"><p>Walking safaris, dugout canoes, and regulated 4x4 jeep routes deliver deeper wildlife encounters without stressing captive elephants or compacting sensitive riverbank habitats.</p></div>
+            </details>
+            <details class="faq-item">
+              <summary>What are the golden rules during a wildlife sighting?</summary>
+              <div class="faq-body"><p>Wear muted earth tones (olive, sand, bark), keep voices at a whisper, disable camera flashes, maintain at least 30 meters from rhinos, and pack out every piece of waste.</p></div>
+            </details>
+            <details class="faq-item">
+              <summary>How do I reach Chitwan from Kathmandu or Pokhara?</summary>
+              <div class="faq-body"><p>Fly 25 minutes from Kathmandu to Bharatpur Airport (BHR), followed by a 30-minute drive to Sauraha or Meghauli. Scenic overland tourist coaches also connect Kathmandu and Pokhara in 5 to 6 hours.</p></div>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section id="plan" class="section">
         <div class="container">
-          <h2 id="plan-heading">Plan Your VanaChitwan Visit</h2>
-          <div class="plan-layout">
-            <form class="plan-form" action="#" method="GET">
-              <div class="field">
-                <label for="full-name">Full Name</label>
-                <input
-                  type="text"
-                  id="full-name"
-                  name="fullName"
-                  placeholder="e.g., Sita Gurung"
-                  required
-                />
+          <div class="planner-shell">
+            <div class="planner-copy">
+              <p class="eyebrow">Client-Side Trip Preview</p>
+              <h2 class="section-title">Draft Your Chitwan Itinerary</h2>
+              <p class="section-subtitle">Configure your ideal season, focus, and group size below. Submitting previews a local confirmation modal right in your browser—no data is transmitted to any server.</p>
+              <ul class="planner-highlights">
+                <li>100% static HTML5 validation &amp; CSS3 modal</li>
+                <li>Zero server mutations or external tracking</li>
+                <li>Ethical, community-first safari recommendations</li>
+              </ul>
+            </div>
+            <form class="planner-form" action="#demo-confirmation" method="get">
+              <div class="form-grid">
+                <div class="form-field"><label for="traveler-name">Traveler Name</label><input id="traveler-name" name="name" type="text" required minlength="2" placeholder="Sita Gurung" /></div>
+                <div class="form-field"><label for="traveler-email">Email Address</label><input id="traveler-email" name="email" type="email" required placeholder="sita@example.com" /></div>
+                <div class="form-field">
+                  <label for="preferred-season">Preferred Season</label>
+                  <select id="preferred-season" name="season" required>
+                    <option value="">Select a season...</option><option value="autumn">Autumn (Oct – Nov)</option><option value="winter">Winter (Dec – Feb)</option><option value="spring">Spring (Mar – May)</option><option value="monsoon">Monsoon (Jun – Sep)</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="exp-focus">Experience Focus</label>
+                  <select id="exp-focus" name="focus" required>
+                    <option value="">Select focus...</option><option value="safaris">Jungle Safaris &amp; Birding</option><option value="heritage">Tharu Cultural Heritage</option><option value="eco-stay">Riverfront Eco-Resorts</option><option value="balanced">Balanced Wildlife + Culture</option>
+                  </select>
+                </div>
+                <div class="form-field"><label for="group-size">Group Size (1–16)</label><input id="group-size" name="guests" type="number" min="1" max="16" value="2" required /></div>
+                <div class="form-field">
+                  <label for="stay-style">Stay Style</label>
+                  <select id="stay-style" name="stay" required>
+                    <option value="tented">Riverfront Tented Camp</option><option value="villa">Sauraha Boutique Eco-Villa</option><option value="homestay">Tharu Community Homestay</option>
+                  </select>
+                </div>
               </div>
-
-              <div class="field">
-                <label for="email">Email Address</label>
-                <input
-                  type="email"
-                  id="email"
-                  name="email"
-                  placeholder="sita@example.com"
-                  required
-                />
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Preview Demo Itinerary</button>
+                <a class="demo-preview-link" href="#demo-confirmation">Open confirmation preview directly</a>
               </div>
-
-              <div class="field">
-                <label for="experience">Preferred Experience</label>
-                <select id="experience" name="experience" required>
-                  <option value="">-- Select an experience --</option>
-                  <option value="jeep-safari">Jeep Jungle Safari</option>
-                  <option value="canoe-ride">Rapti River Canoe Ride</option>
-                  <option value="tharu-culture">Tharu Cultural Evening</option>
-                </select>
-              </div>
-
-              <div class="field">
-                <label for="notes">Special Requests</label>
-                <textarea
-                  id="notes"
-                  name="notes"
-                  rows="3"
-                  placeholder="Group size or dietary needs..."
-                ></textarea>
-              </div>
-
-              <button class="btn-cta" type="submit">Send Inquiry</button>
             </form>
-            <figure class="section-media">
-              <img
-                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Rapti_River_Sunset_Light.jpg/1280px-Rapti_River_Sunset_Light.jpg"
-                alt="Golden sunset over the Rapti River in Sauraha, Chitwan"
-                width="800"
-              />
-              <figcaption>
-                Rapti River sunsets included in every VanaChitwan trip.
-              </figcaption>
-            </figure>
           </div>
         </div>
       </section>
     </main>
+
+    <div id="demo-confirmation" class="target-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <a href="#plan" class="modal-backdrop" aria-label="Close confirmation dialog"></a>
+      <div class="modal-card">
+        <span class="badge badge-terracotta">Client-Side Demo</span>
+        <h2 id="modal-title">Demo Inquiry Preview</h2>
+        <p>
+          <strong>Client-Side Only.</strong> No data was sent to a server or stored remotely.
+          Your itinerary preferences were validated natively using HTML5 form constraints and
+          displayed via CSS <code>:target</code>.
+        </p>
+        <div class="modal-actions">
+          <a href="#plan" class="btn btn-primary">Return to Planner</a>
+          <a href="#experiences" class="btn btn-secondary">Browse Experiences</a>
+        </div>
+      </div>
+    </div>
 
     <footer class="site-footer">
       <div class="container footer-grid">
         <div class="footer-brand">
           <p class="footer-title">VanaChitwan</p>
           <p class="footer-coords">27.5291&deg; N, 84.3542&deg; E · Chitwan, Nepal</p>
-          <p class="footer-pledge">Committed to ethical, elephant-free wildlife observation and indigenous Tharu stewardship.</p>
+          <p class="footer-pledge">Committed to ethical, elephant-free wildlife observation and indigenous Tharu cultural stewardship across Nepal’s Terai grasslands.</p>
         </div>
         <nav class="footer-nav" aria-label="Footer navigation">
           <p class="footer-heading">Explore</p>
           <ul>
-            <li><a href="#hero">Home</a></li>
-            <li><a href="#wildlife">Wildlife</a></li>
-            <li><a href="#faq">FAQ</a></li>
-            <li><a href="#plan">Plan Trip</a></li>
+            <li><a href="#experiences">Experiences</a></li>
+            <li><a href="#wildlife">Wildlife &amp; Landmarks</a></li>
+            <li><a href="#seasons">Seasonality Guide</a></li>
+            <li><a href="#faq">Safari Etiquette</a></li>
+            <li><a href="#plan">Trip Planner Demo</a></li>
           </ul>
         </nav>
         <div class="footer-note">
           <p class="footer-heading">Static Week 1 Demo</p>
-          <p>Built strictly with Semantic HTML5 and Vanilla CSS3, zero JavaScript.</p>
+          <p>Built strictly with Semantic HTML5 and Vanilla CSS3—zero JavaScript, zero frameworks, and zero server mutations.</p>
         </div>
       </div>
       <div class="container footer-bottom">
-        <p>&copy; 2026 VanaChitwan Cultural &amp; Eco-Tourism Portal.</p>
+        <p>&copy; 2026 VanaChitwan Cultural &amp; Eco-Tourism Portal. Static Client-Side Demo.</p>
       </div>
-    </footer>
     </footer>
   </body>
 </html>
