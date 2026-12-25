@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-labelledby="tiger-title">
+  <title id="tiger-title">Royal Bengal Tiger corridor in Chitwan Sal forest</title>
+  <defs>
+    <linearGradient id="tg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14281D"/>
+      <stop offset="55%" stop-color="#284835"/>
+      <stop offset="100%" stop-color="#C25934"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#tg)"/>
+  <!-- Sal Tree Trunks -->
+  <g fill="#0D1C14" opacity="0.65">
+    <rect x="75" y="0" width="38" height="500"/>
+    <rect x="210" y="0" width="26" height="500"/>
+    <rect x="590" y="0" width="44" height="500"/>
+    <rect x="705" y="0" width="28" height="500"/>
+  </g>
+  <!-- Bengal Tiger Silhouette -->
+  <g transform="translate(245, 250)" fill="#C25934">
+    <path d="M18 115 Q55 100 95 75 Q145 55 215 62 Q255 64 282 48 Q305 42 320 56 Q326 68 312 78 L292 84 L286 152 L262 152 L264 102 Q218 110 175 104 L166 152 L142 152 L148 104 L110 108 L92 152 L68 152 L82 104 Q44 126 12 132 Z"/>
+    <path d="M18 115 Q-18 108 -32 82" stroke="#C25934" stroke-width="10" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>

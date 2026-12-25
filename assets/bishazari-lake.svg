@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-labelledby="lake-title">
+  <title id="lake-title">Bis Hazari Tal wetlands and migratory birds at dawn</title>
+  <defs>
+    <linearGradient id="lg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#14281D"/>
+      <stop offset="50%" stop-color="#355B46"/>
+      <stop offset="100%" stop-color="#1B3829"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#lg)"/>
+  <circle cx="200" cy="145" r="56" fill="#D69A3A" opacity="0.72"/>
+  <rect x="0" y="275" width="800" height="225" fill="#14281D" opacity="0.7"/>
+  <!-- Lotus pads -->
+  <ellipse cx="220" cy="390" rx="48" ry="14" fill="#4E5D52"/>
+  <ellipse cx="320" cy="415" rx="36" ry="11" fill="#4E5D52"/>
+  <ellipse cx="600" cy="380" rx="54" ry="15" fill="#4E5D52"/>
+  <!-- Migratory Birds -->
+  <g stroke="#F6F3EC" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.85">
+    <path d="M450 130 Q465 112 480 130 Q495 112 510 130"/>
+    <path d="M530 105 Q542 92 554 105 Q566 92 578 105"/>
+    <path d="M580 150 Q590 138 600 150 Q610 138 620 150"/>
+  </g>
+</svg>
